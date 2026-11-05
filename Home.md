@@ -87,7 +87,7 @@
 AI          Groq (openai/gpt-oss-120b) 우선 · 로컬 Ollama 대체
 DB          SQLite
 인프라       맥 미니(RHEL) · systemd · nginx · Tailscale Funnel
-운영         자동 백업(7일+30일) · 감시 4축 · 로그 영구화
+운영         자동 백업(7일+30일) · 유닛·응답·시세·지표 감시 · 로그 영구화
 데이터       yfinance · FRED · Finnhub (+RSS 백업)  (전부 무료)
 ```
 
